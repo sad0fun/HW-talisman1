@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "hw_talisman_indicator",
+  "version": "${version}",
+  "name": "HolyWorld Talisman Indicator",
+  "description": "Подсветка и бейджи талисманов и сфер HolyWorld в слотах, хотбаре и в руках у себя и других игроков.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.holyworld.indicator.HwTalismanIndicatorClient"
+    ]
+  },
+  "mixins": [
+    "hw_talisman_indicator.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
